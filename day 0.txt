@@ -1,0 +1,19 @@
+day 0 
+04/09/2025 - Thursday
+
+installed 
+vsbuilt tools,
+cmake,vcpkg,poco,yugabyte on docker.
+
+problems faced
+installing cmake,vcpkg
+building the sample code gave lots of errors
+missing poco packages or .cmake files
+
+how did u solved
+reinstalled the resources
+used chatgpt to find what specific error meant
+as it was a new library , used those tools for the first time.
+
+
+
